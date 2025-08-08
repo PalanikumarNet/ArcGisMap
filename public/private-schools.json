@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.421, 37.778] },
+      "properties": {
+        "Name": "St. John Primary School",
+        "Type": "Primary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.425, 37.776] },
+      "properties": {
+        "Name": "Grace Secondary Academy",
+        "Type": "Secondary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.428, 37.774] },
+      "properties": {
+        "Name": "Blue Sky Special School",
+        "Type": "Special",
+        "Status": "Inactive"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.436, 37.772] },
+      "properties": {
+        "Name": "Sunshine Primary School",
+        "Type": "Primary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.440, 37.770] },
+      "properties": {
+        "Name": "Green Valley Secondary School",
+        "Type": "Secondary",
+        "Status": "Inactive"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.445, 37.768] },
+      "properties": {
+        "Name": "Sunrise Special Education Center",
+        "Type": "Special",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.450, 37.766] },
+      "properties": {
+        "Name": "Maple Leaf Primary School",
+        "Type": "Primary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.455, 37.764] },
+      "properties": {
+        "Name": "Riverbend Secondary Academy",
+        "Type": "Secondary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.460, 37.762] },
+      "properties": {
+        "Name": "Harbor Special School",
+        "Type": "Special",
+        "Status": "Inactive"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.465, 37.760] },
+      "properties": {
+        "Name": "Pine Hill Primary School",
+        "Type": "Primary",
+        "Status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.470, 37.758] },
+      "properties": {
+        "Name": "Oakridge Secondary School",
+        "Type": "Secondary",
+        "Status": "Inactive"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-122.475, 37.756] },
+      "properties": {
+        "Name": "Lakeside Special School",
+        "Type": "Special",
+        "Status": "Active"
+      }
+    }
+  ]
+}

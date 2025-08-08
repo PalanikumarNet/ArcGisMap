@@ -1,0 +1,14 @@
+<div class="map-container">
+  <div id="viewDiv" class="map-view"></div>
+
+  <div class="filter-panel">
+    <h3>Filters</h3>
+    <div *ngFor="let field of filterFields" class="filter-item">
+      <label>{{field}}:</label>
+      <select (change)="onFilterChange(field, $any($event.target).value)">
+        <option value="">All</option>
+        <option *ngFor="let val of filters?.[field]" [value]="val">{{val}}</option>
+      </select>
+    </div>
+  </div>
+</div>

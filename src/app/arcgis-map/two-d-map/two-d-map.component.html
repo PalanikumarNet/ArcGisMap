@@ -1,0 +1,42 @@
+<title>2D Map</title>
+<div class="map-container">
+  <div class="map-toolbar">
+    <button (click)="setMode('pin')">📍 Pin</button>
+    <button (click)="setMode('draw')">✏️ Draw</button>
+    <button (click)="setMode('fire')">🔥 Fire Layer</button>
+    <button (click)="setMode('school')">🏫 School Layer</button>
+    <button (click)="setMode('export')">📤 Export</button>
+  </div>
+
+  <div #mapViewNode class="map-view-node"></div>
+
+    <div class="map-filters" *ngIf="schoolsLayerActive">
+    <h4>School Filter</h4>
+    <span>Type:</span>
+    <ul>
+      <li *ngFor="let t of types">
+        <input
+          type="checkbox"
+          [checked]="selectedTypes.includes(t)"
+          (change)="onTypeChecked(t, $any($event.target).checked)"
+        > {{t}}
+      </li>
+    </ul>
+    <span>Status:</span>
+    <ul>
+      <li *ngFor="let s of statuses">
+        <input
+          type="checkbox"
+          [checked]="selectedStatuses.includes(s)"
+          (change)="onStatusChecked(s, $any($event.target).checked)"
+        > {{s}}
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+
+
+
+

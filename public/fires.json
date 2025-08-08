@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "fire_id": "FIRE001",
+        "fire_type": "Prescribed",
+        "status": "Submitted",
+        "intensity": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-100.0, 38.0],
+            [-100.2, 38.0],
+            [-100.2, 38.2],
+            [-100.0, 38.2],
+            [-100.0, 38.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fire_id": "FIRE002",
+        "fire_type": "Wildfire",
+        "status": "Saved",
+        "intensity": 12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-99.5, 37.5],
+            [-99.7, 37.5],
+            [-99.7, 37.7],
+            [-99.5, 37.7],
+            [-99.5, 37.5]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "fire_id": "FIRE003",
+        "fire_type": "Prescribed",
+        "status": "Saved",
+        "intensity": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-99.0, 38.0],
+            [-99.2, 38.0],
+            [-99.2, 38.2],
+            [-99.0, 38.2],
+            [-99.0, 38.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

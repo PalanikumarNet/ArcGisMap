@@ -1,0 +1,28 @@
+<main class="main">
+  <div class="content">
+    <div class="left-side">
+      <h1>{{ title }}</h1>
+      <p>We can explore ArcGis Map features here 🎉</p>
+    </div>
+    <div class="divider" role="separator" aria-label="Divider"></div>
+    <div class="right-side">
+      <div class="pill-group">
+        @for (item of [
+          { title: '2D Map Features', routerLink: '2d' },
+          { title: '3D Map Features', routerLink: '3d' },
+          { title: 'Layer Features', routerLink: 'layered' },
+        ]; track item.title) {
+          <a
+            class="pill"
+            [href]="item.routerLink"
+          >
+            <span>{{ item.title }}</span>
+          </a>
+        }
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<router-outlet />
